@@ -8,3 +8,5 @@ Welcome to the smex web ui wiki!
 2. npm install -g @angular/cli
 ## start development test server
 1. ng serve Paypal
+## build project deployment
+1. docker build -t smui:latest .
